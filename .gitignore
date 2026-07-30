@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Competition data (download separately, don't commit)
+data/
+*.csv
+!sample_submission.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Submission outputs
+submission.csv
